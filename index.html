@@ -3,13 +3,11 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Live Event Software & Custom Automation | Pixel Array</title>
+<title>Live Event Software &amp; Custom Automation | Pixel Array</title>
 <meta name="description" content="Turnkey event software and custom technical programming for the live production industry. Explore TableCo seating charts, interactive audience scales, iPad lead capture tools, and custom digital workflows.">
 <meta name="keywords" content="event software, seating chart builder, expo lead capture, interactive voting scale, event comms matrix, free qr code generator, custom workflow automation, live production tools, av software, cloud deployment">
 
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.css">
 <link rel="stylesheet" href="css/main.css">
-
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-X68VEX2VRE"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -58,7 +56,7 @@
       "description": "A real-time, multi-tenant audience voting and live engagement system with operator dashboard and dynamic on-screen graphics.",
       "offers": {
         "@type": "Offer",
-        "price": "14.99",
+        "price": "9.99",
         "priceCurrency": "AUD",
         "availability": "https://schema.org/InStock"
       },
@@ -69,7 +67,7 @@
       "name": "Expo Lead Capture",
       "operatingSystem": "Web browser, iOS, Android",
       "applicationCategory": "BusinessApplication",
-      "description": "A branded, digital check-in system that runs on anywhere, capturing attendee data in real time and exporting cleanly to Excel. Perfect for your next exhibition stand",
+      "description": "A branded, digital check-in system that runs anywhere, capturing attendee data in real time and exporting cleanly to Excel. Perfect for your next exhibition stand.",
       "offers": {
         "@type": "Offer",
         "price": "9.99",
@@ -126,228 +124,351 @@
 </head>
 <body>
 
-<a href="#main" class="sr-only focus:absolute">Skip to content</a>
+<a href="#main" class="sr-only">Skip to content</a>
 
 <header class="site-head">
   <div class="head-row">
-    <a href="index.html" class="brand"><span class="mark" aria-hidden="true"></span>Pixel<span class="x">Array</span></a>
+    <a href="index.html" class="brand" aria-label="Pixel Array Home">
+      <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span><span></span></span>
+      <span>Pixel <span class="brand-muted">Array</span></span>
+    </a>
 
     <nav class="primary" aria-label="Primary">
-      <a href="#daveco-suite" style="color: var(--paper);">DaveCo Suite</a>
+      <div class="nav-dropdown" data-dropdown>
+        <button type="button" class="nav-drop-btn" data-dropdown-trigger aria-expanded="false" aria-haspopup="true">
+          DaveCo Suite
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+        </button>
+        <div class="nav-drop-menu" role="menu">
+          <a href="seating-chart.html" class="nav-drop-item" role="menuitem">
+            <div><strong><span class="dot" style="background:#E59852"></span>TableCo</strong><span class="desc">Live sync seating charts &amp; kiosks</span></div>
+            <span class="price">$14.99</span>
+          </a>
+          <a href="scale.html" class="nav-drop-item" role="menuitem">
+            <div><strong><span class="dot" style="background:#5AC8FA"></span>ScaleCo</strong><span class="desc">Real-time audience polling physics</span></div>
+            <span class="price">$9.99</span>
+          </a>
+          <a href="expo.html" class="nav-drop-item" role="menuitem">
+            <div><strong><span class="dot" style="background:#34D399"></span>CaptureCo</strong><span class="desc">Branded expo lead capture &amp; CSV</span></div>
+            <span class="price">$9.99</span>
+          </a>
+          <a href="signal.html" class="nav-drop-item" role="menuitem">
+            <div><strong><span class="dot" style="background:#FF6B4A"></span>SignalCo</strong><span class="desc">Site-wide digital comms matrix</span></div>
+            <span class="price">$14.99</span>
+          </a>
+          <a href="timerco.html" class="nav-drop-item" role="menuitem">
+            <div><strong><span class="dot" style="background:#3B82F6"></span>TimerCo</strong><span class="desc">Zero-latency DSM stage timer</span></div>
+            <span class="price">$9.99</span>
+          </a>
+          <div class="nav-drop-divider"></div>
+          <a href="qr.html" class="nav-drop-item" role="menuitem">
+            <div><strong><span class="dot" style="background:#F5F5F7"></span>QR Generator</strong><span class="desc">Permanent, no-expiry event QR codes</span></div>
+            <span class="price">Free</span>
+          </a>
+        </div>
+      </div>
       <a href="#software">Custom Dev</a>
       <a href="qr.html">Free QR Tool</a>
-      <a href="pay.html">Pay invoice</a>
+      <a href="pay.html">Pay Invoice</a>
       <a href="#contact">Contact</a>
     </nav>
 
     <div class="head-actions">
-      <a href="#book" class="btn btn-marker">Book a meeting</a>
+      <a href="#book" class="btn btn-primary btn-sm cta-desktop">Book a meeting</a>
       <button type="button" class="nav-toggle" data-nav-open aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
       </button>
     </div>
   </div>
 </header>
 
 <div class="scrim" data-scrim></div>
-<nav id="mobile-nav" class="mobile-panel" data-nav-panel aria-label="Mobile">
-  <button class="close" data-nav-close aria-label="Close menu">
-    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 18L18 6M6 6l12 12"/></svg>
+<nav id="mobile-nav" class="mobile-panel" data-nav-panel aria-label="Mobile navigation">
+  <button type="button" class="close" data-nav-close aria-label="Close menu">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 18L18 6M6 6l12 12"/></svg>
   </button>
-  <a href="#daveco-suite">DaveCo Suite</a>
-  <a href="#software">Custom Dev</a>
-  <a href="qr.html">Free QR Tool</a>
-  <a href="pay.html">Pay invoice</a>
+  <p class="mobile-section-label">DaveCo Software Suite</p>
+  <a href="seating-chart.html">TableCo Seating <span class="tag">$14.99</span></a>
+  <a href="scale.html">ScaleCo Polling <span class="tag">$9.99</span></a>
+  <a href="expo.html">CaptureCo Expo <span class="tag">$9.99</span></a>
+  <a href="signal.html">SignalCo Comms <span class="tag">$14.99</span></a>
+  <a href="timerco.html">TimerCo DSM <span class="tag">$9.99</span></a>
+  <p class="mobile-section-label">Studio &amp; Clients</p>
+  <a href="qr.html">Free QR Generator <span class="tag">Free</span></a>
+  <a href="#software">Custom Development</a>
+  <a href="pay.html">Pay Invoice</a>
   <a href="#contact">Contact</a>
-  <a href="#book" style="color: var(--marker);">Book a meeting</a>
+  <a href="#book" class="btn btn-primary btn-full mobile-cta">Book a meeting</a>
 </nav>
 
 <main id="main">
 
   <section class="hero">
-    <div class="grid-bg" aria-hidden="true"></div>
-    <div class="crosshair" aria-hidden="true"></div>
-    <div class="hud" aria-hidden="true">X <span data-hud-x>0000</span> &nbsp; Y <span data-hud-y>0000</span></div>
-
-    <div class="wrap hero-inner">
+    <div class="hero-grid" aria-hidden="true"></div>
+    <div class="wrap hero-inner hero-split">
       <div class="reveal">
-        <p class="eyebrow">Event Software &amp; Technical Automation</p>
-        <h1 class="hero-title">Live software<br><em>built to run.</em></h1>
-        <p class="hero-sub">Pixel Array deploys turnkey event tools and custom programming solutions—so your show is engineered for perfection before load-in.</p>
+        <div class="pill"><span class="led" aria-hidden="true"></span>Event Software &amp; Technical Automation</div>
+        <h1 class="hero-title">Live software<br><span class="muted">built to run.</span></h1>
+        <p class="hero-sub">Pixel Array deploys turnkey event tools and bespoke production software—engineered to hold up under show pressure before load-in even starts.</p>
         <div class="hero-ctas">
-          <a href="#daveco-suite" class="btn btn-marker">Explore Software Suite ↓</a>
-          <a href="#software" class="btn btn-ghost">Custom Development</a>
+          <a href="#daveco-suite" class="btn btn-primary btn-lg">Explore DaveCo Suite</a>
+          <a href="#software" class="btn btn-secondary btn-lg">Custom Development</a>
         </div>
       </div>
 
-      <div class="reveal draft-panel" style="transition-delay:120ms">
-        <div class="tag"><span>SOFTWARE SUITE / V2.5</span><span>CLOUD DEPLOYED</span></div>
-        <ul>
-          <li>Seating charts <span>TABLECO</span></li>
-          <li>Audience voting <span>LIVE SCALE</span></li>
-          <li>Check in user capture - built for expos<span>CAPTURE CO</span></li>
-          <li>Site-wide comms <span>SIGNALCO</span></li>
-          <li>Stage timer <span>TIMERCO</span></li>
-          <li>Bespoke Builds <span>CUSTOM DEV</span></li>
+      <div class="reveal rack-panel" style="transition-delay:90ms">
+        <div class="rack-header">
+          <span>DaveCo Suite / v2.5</span>
+          <span class="rack-status">Cloud Deployed</span>
+        </div>
+        <ul class="rack-list">
+          <li>
+            <a href="seating-chart.html">
+              <div><span class="rack-name"><span class="dot" style="background:#E59852"></span>TableCo</span><span class="rack-desc">Drag-and-drop seating &amp; live kiosks</span></div>
+              <span class="rack-code">$14.99</span>
+            </a>
+          </li>
+          <li>
+            <a href="scale.html">
+              <div><span class="rack-name"><span class="dot" style="background:#5AC8FA"></span>ScaleCo</span><span class="rack-desc">Real-time audience voting physics</span></div>
+              <span class="rack-code">$9.99</span>
+            </a>
+          </li>
+          <li>
+            <a href="expo.html">
+              <div><span class="rack-name"><span class="dot" style="background:#34D399"></span>CaptureCo</span><span class="rack-desc">Expo lead check-in &amp; CSV export</span></div>
+              <span class="rack-code">$9.99</span>
+            </a>
+          </li>
+          <li>
+            <a href="signal.html">
+              <div><span class="rack-name"><span class="dot" style="background:#FF6B4A"></span>SignalCo</span><span class="rack-desc">Site-wide digital comms matrix</span></div>
+              <span class="rack-code">$14.99</span>
+            </a>
+          </li>
+          <li>
+            <a href="timerco.html">
+              <div><span class="rack-name"><span class="dot" style="background:#3B82F6"></span>TimerCo</span><span class="rack-desc">Zero-latency DSM stage timer</span></div>
+              <span class="rack-code">$9.99</span>
+            </a>
+          </li>
+          <li>
+            <a href="#software">
+              <div><span class="rack-name"><span class="dot" style="background:#F5F5F7"></span>Custom Dev</span><span class="rack-desc">Bespoke show tools &amp; automation</span></div>
+              <span class="rack-code">BESPOKE</span>
+            </a>
+          </li>
         </ul>
       </div>
     </div>
   </section>
 
-  <section class="strip">
-    <div class="wrap strip-grid">
-      <div class="strip-item reveal"><p class="num">Turnkey</p><p class="label">Event Software</p></div>
-      <div class="strip-item reveal" style="transition-delay:50ms"><p class="num">Bespoke</p><p class="label">Technical Dev</p></div>
-      <div class="strip-item reveal" style="transition-delay:100ms"><p class="num">Scalable</p><p class="label">Cloud Architecture</p></div>
-      <div class="strip-item reveal" style="transition-delay:150ms"><p class="num">Zero-Latency</p><p class="label">Data Sync</p></div>
+  <section class="metrics-strip" aria-label="Core capabilities">
+    <div class="wrap">
+      <div class="metrics-grid">
+        <div class="metric-cell reveal">
+          <p class="metric-val">Turnkey</p>
+          <p class="metric-label">Event Software</p>
+        </div>
+        <div class="metric-cell reveal" style="transition-delay:40ms">
+          <p class="metric-val">Bespoke</p>
+          <p class="metric-label">Technical Dev</p>
+        </div>
+        <div class="metric-cell reveal" style="transition-delay:80ms">
+          <p class="metric-val">No Subscriptions</p>
+          <p class="metric-label">Pay Per Event</p>
+        </div>
+        <div class="metric-cell reveal" style="transition-delay:120ms">
+          <p class="metric-val">Zero-Latency</p>
+          <p class="metric-label">Cloud Sync</p>
+        </div>
+      </div>
     </div>
   </section>
 
   <!-- DAVECO SUITE SECTION -->
-  <section id="daveco-suite" class="block" style="padding-top: 5rem; background: rgba(255,255,255,0.02); border-bottom: 1px solid rgba(255,255,255,0.05);">
+  <section id="daveco-suite" class="block">
     <div class="wrap">
-      <div class="block-head reveal">
-        <p class="eyebrow" style="color: var(--marker);">Turnkey Software</p>
-        <h2>Dave-Co Software Suite</h2>
-        <p>Ready-to-deploy digital tools designed specifically for the live events industry. Eliminate busywork, streamline registration, and elevate your interactive production value instantly.</p>
-        <p>All single use premium purchases valid for 5 business days</p>
+      <div class="section-head reveal">
+        <p class="eyebrow">Turnkey Software</p>
+        <h2>DaveCo Software Suite</h2>
+        <p>Ready-to-deploy web applications purpose-built for live production teams. Zero bloat, instant provisioning, and isolated cloud databases per show.</p>
+        <div class="note-pill">All single-use Pro event licenses are valid for 5 business days</div>
       </div>
 
-      <div class="feature-grid">
-        <article class="feature reveal" style="border-color: rgba(255,255,255,0.15); background: var(--ink-raised);">
-          <span class="frame-no" style="color: var(--marker);">APP 01</span>
+      <div class="suite-grid suite-grid-3">
+        <a href="seating-chart.html" class="card reveal">
+          <div class="card-top">
+            <span class="card-index"><span class="dot" style="background:#E59852"></span>01 / Seating</span>
+            <span class="card-price">$14.99 / event</span>
+          </div>
           <h3>TableCo Seating Software</h3>
-          <p>The lightning-fast, drag-and-drop seating chart builder. Upload your guest list, arrange your floor plan, and output pristine, boardroom-ready PDFs in seconds. <strong>$14.99 per event.</strong></p>
-          <a href="seating-chart.html" class="btn btn-ghost" style="margin-top: 20px; width: 100%; justify-content: center;">Explore TableCo</a>
-        </article>
+          <p>Lightning-fast drag-and-drop seating charts with instant FOH-to-foyer kiosk syncing. Upload guest lists, adjust floor plans on the fly, and output clean PDFs.</p>
+          <div class="card-foot"><span>Explore TableCo</span><span class="arrow">→</span></div>
+        </a>
 
-        <article class="feature reveal" style="transition-delay:80ms; border-color: rgba(255,255,255,0.15); background: var(--ink-raised);">
-          <span class="frame-no" style="color: var(--marker);">APP 02</span>
+        <a href="scale.html" class="card reveal" style="transition-delay:50ms">
+          <div class="card-top">
+            <span class="card-index"><span class="dot" style="background:#5AC8FA"></span>02 / Polling</span>
+            <span class="card-price">$9.99 / event</span>
+          </div>
           <h3>Interactive Audience Scale</h3>
-          <p>A real-time, multi-tenant voting system that turns any live presentation into a massive interactive experience. Includes operator dashboard and dynamic on-screen graphics. <strong>$14.99 per event.</strong></p>
-          <a href="scale.html" class="btn btn-ghost" style="margin-top: 20px; width: 100%; justify-content: center;">Explore Scale</a>
-        </article>
+          <p>Real-time physics-driven voting that turns any keynote into an interactive moment. Dedicated operator controls, vision-mixer output, and mobile voting app.</p>
+          <div class="card-foot"><span>Explore ScaleCo</span><span class="arrow">→</span></div>
+        </a>
 
-        <article class="feature reveal" style="transition-delay:160ms; border-color: rgba(255,255,255,0.15); background: var(--ink-raised);">
-          <span class="frame-no" style="color: var(--marker);">APP 03</span>
+        <a href="expo.html" class="card reveal" style="transition-delay:100ms">
+          <div class="card-top">
+            <span class="card-index"><span class="dot" style="background:#34D399"></span>03 / Exhibitions</span>
+            <span class="card-price">$9.99 / event</span>
+          </div>
           <h3>Expo Lead Capture</h3>
-          <p>Ditch the expensive barcode scanners. A branded, lightning-fast digital check-in system that runs on any iPad and exports your leads straight to Excel. <strong>$9.99 per event.</strong></p>
-          <a href="expo.html" class="btn btn-ghost" style="margin-top: 20px; width: 100%; justify-content: center;">Explore Capture</a>
-        </article>
-        
-        <article class="feature reveal" style="transition-delay:240ms; border-color: rgba(255,255,255,0.15); background: var(--ink-raised);">
-          <span class="frame-no" style="color: var(--marker);">APP 04</span>
+          <p>Ditch the $500 venue barcode scanners. A branded digital check-in kiosk that runs in any tablet browser and streams leads straight to CSV/Excel.</p>
+          <div class="card-foot"><span>Explore CaptureCo</span><span class="arrow">→</span></div>
+        </a>
+
+        <a href="signal.html" class="card reveal" style="transition-delay:150ms">
+          <div class="card-top">
+            <span class="card-index"><span class="dot" style="background:#FF6B4A"></span>04 / Comms</span>
+            <span class="card-price">$14.99 / event</span>
+          </div>
           <h3>SignalCo Comms Matrix</h3>
-          <p>Ditch the noisy radio chatter. Deploy a zero-latency, site-wide digital comms matrix with global show cues and Twitch-style stream moderation. <strong>$14.99 per event.</strong></p>
-          <a href="signal.html" class="btn btn-ghost" style="margin-top: 20px; width: 100%; justify-content: center;">Explore SignalCo</a>
-        </article>
+          <p>Silence noisy radio chatter with a site-wide digital comms matrix. Push global Standby and Show Go cues across every crew screen with stream moderation.</p>
+          <div class="card-foot"><span>Explore SignalCo</span><span class="arrow">→</span></div>
+        </a>
 
-        <article class="feature reveal" style="transition-delay:320ms; border-color: rgba(255,255,255,0.15); background: var(--ink-raised);">
-          <span class="frame-no" style="color: var(--marker);">APP 05</span>
+        <a href="timerco.html" class="card reveal" style="transition-delay:200ms">
+          <div class="card-top">
+            <span class="card-index"><span class="dot" style="background:#3B82F6"></span>05 / Stage Timing</span>
+            <span class="card-price">$9.99 / event</span>
+          </div>
           <h3>TimerCo Stage Timer</h3>
-          <p>A cloud-based downstage monitor (DSM) and show caller timing system. Zero latency sync, local math engine, and instant flashing stage alerts. <strong>$9.99 per event.</strong></p>
-          <a href="timerco.html" class="btn btn-ghost" style="margin-top: 20px; width: 100%; justify-content: center;">Explore TimerCo</a>
-        </article>
+          <p>Cloud-synced downstage monitor (DSM) and show-caller clock. Local math engine keeps counting through Wi-Fi drops, with instant flash alerts and overtime pulses.</p>
+          <div class="card-foot"><span>Explore TimerCo</span><span class="arrow">→</span></div>
+        </a>
+
+        <a href="#software" class="card reveal" style="transition-delay:250ms;background:var(--bg-elevated);">
+          <div class="card-top">
+            <span class="card-index"><span class="dot" style="background:#F5F5F7"></span>06 / Studio</span>
+            <span class="card-price">Custom Scope</span>
+          </div>
+          <h3>Bespoke Show Builds</h3>
+          <p>Need a one-off registration portal, LED wall data feed, or custom automation script tailored to your exact show flow? Built in-house from brief to show day.</p>
+          <div class="card-foot"><span>Discuss a build</span><span class="arrow">→</span></div>
+        </a>
       </div>
 
-      <!-- FREE TOOLS BANNER (THE SPRUIK) -->
-      <div style="margin-top: 4rem; background: var(--ink-raised); border: 1px solid var(--marker); padding: 2.5rem; border-radius: 8px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 2rem;" class="reveal">
-        <div style="flex: 1; min-width: 280px;">
-          <p class="eyebrow" style="color: var(--marker);">100% Free Utility</p>
-          <h3 style="margin-top: 0; font-size: 1.75rem;">No-Expiry QR Code Generator</h3>
-          <p style="color: var(--paper-dim); margin-bottom: 0; max-width: 650px;">Stop using "free" QR generators that expire after 14 days or force you to create an account. Generate permanent, high-res QR codes for your event registrations instantly right from your browser.</p>
+      <!-- FREE UTILITY BANNER -->
+      <div class="utility-banner reveal">
+        <div class="utility-banner-body">
+          <p class="eyebrow" style="margin-bottom:0.65rem;">100% Free Utility</p>
+          <h3>No-Expiry Event QR Code Generator</h3>
+          <p>Stop getting burned by "free" QR tools that expire after 14 days or lock downloads behind an account wall. Generate permanent, print-ready QR codes directly in your browser.</p>
         </div>
-        <a href="qr.html" class="btn btn-marker" style="white-space: nowrap;">Use Free Tool</a>
+        <a href="qr.html" class="btn btn-primary">Launch QR Tool</a>
       </div>
-
     </div>
   </section>
 
-  <!-- CUSTOM DEV SECTION (Simplified) -->
-  <section id="software" class="block" style="border-top: 1px solid rgba(255,255,255,0.05); padding-bottom: 6rem;">
+  <!-- CUSTOM DEV SECTION -->
+  <section id="software" class="block block-alt">
     <div class="wrap">
-      <div class="block-head reveal" style="max-width: 750px; margin: 0 auto; text-align: center;">
+      <div class="section-head centered reveal">
         <p class="eyebrow">Bespoke Client Builds</p>
-        <h2>Need a custom-made piece of software for your next event?</h2>
-        <p>From bespoke registration portals and live data dashboards to unique on-screen audience interactions, we build tailored digital tools to solve your exact production challenges. If you have an idea for a tool that would make your show run flawlessly, we can build it.</p>
-        <a href="#book" class="btn btn-ghost" style="margin-top: 2rem; display: inline-flex;">Discuss a Custom Build</a>
+        <h2>Need custom software built for your next show?</h2>
+        <p>From branded registration portals and live data visualizers to interactive stage graphics and workflow automation scripts, we engineer tailored tools around your exact technical brief.</p>
+        <div style="margin-top:2rem;">
+          <a href="#book" class="btn btn-primary btn-lg">Discuss a Custom Build</a>
+        </div>
       </div>
     </div>
   </section>
 
-  <section class="block" aria-label="Production pipeline">
+  <!-- PIPELINE -->
+  <section id="pipeline" class="block" aria-label="Production pipeline">
     <div class="wrap">
-      <div class="block-head reveal">
+      <div class="section-head reveal">
         <p class="eyebrow">How a job runs</p>
         <h2>Brief to Deployment</h2>
-        <p>A rigorous, structured pipeline—whether we are deploying a turnkey application to your event or building a custom automation script from scratch.</p>
+        <p>A structured engineering workflow—whether provisioning a turnkey DaveCo instance or shipping a custom show build from scratch.</p>
       </div>
 
       <div class="pipeline reveal">
-        <div class="pipe-step"><span class="pn">01</span><h4>Scope</h4><p>Defining the core mechanics, data flow, and technical software requirements.</p></div>
-        <div class="pipe-step"><span class="pn">02</span><h4>Build</h4><p>Code sequencing and technical programming workflows.</p></div>
-        <div class="pipe-step"><span class="pn">03</span><h4>Test</h4><p>Rigorous environment testing and load balancing for live deployment.</p></div>
-        <div class="pipe-step"><span class="pn">04</span><h4>Refine</h4><p>Client review rounds for UI elements, logic flow, and core functionality.</p></div>
-        <div class="pipe-step"><span class="pn">05</span><h4>Deploy</h4><p>Instant application launch and live operator handover.</p></div>
+        <div class="pipe-step"><span class="pn">01</span><h4>Scope</h4><p>Defining show mechanics, data flows, and technical production requirements.</p></div>
+        <div class="pipe-step"><span class="pn">02</span><h4>Build</h4><p>Clean front-end interfaces backed by isolated real-time cloud infrastructure.</p></div>
+        <div class="pipe-step"><span class="pn">03</span><h4>Test</h4><p>Load testing, device checks, and failover verification before doors open.</p></div>
+        <div class="pipe-step"><span class="pn">04</span><h4>Refine</h4><p>Client review rounds for branding, operator ergonomics, and logic tweaks.</p></div>
+        <div class="pipe-step"><span class="pn">05</span><h4>Deploy</h4><p>Instant URL provisioning and clean handover to your live show crew.</p></div>
       </div>
     </div>
   </section>
 
   <section class="cta-band">
     <div class="wrap reveal">
-      <h3>Need turnkey event software for your next event? Let's get chat.</h3>
-      <a href="#book" class="btn btn-marker">Book a meeting</a>
+      <h3>Ready to run tighter software on your next live event?</h3>
+      <div class="hero-ctas" style="justify-content:center;">
+        <a href="#book" class="btn btn-primary btn-lg">Book a meeting</a>
+        <a href="#daveco-suite" class="btn btn-secondary btn-lg">Browse Suite</a>
+      </div>
     </div>
   </section>
 
 </main>
 
-<footer id="contact">
+<footer id="contact" class="site-foot">
   <div class="wrap">
-
-    <div id="book" class="book-panel reveal">
+    <div id="book" class="contact-panel reveal">
       <div>
         <p class="eyebrow">Contact</p>
-        <h2>Get in touch</h2>
-        <p>Send through the project scope, the deadline, and any technical requirements you have—we'll map out the solution on the call.</p>
-        <div class="w-full">
+        <h2>Start a project</h2>
+        <p>Send through the scope, show dates, and technical requirements—we'll map out the build and deployment path on a quick call.</p>
+        <div style="width:100%;">
           <script type="text/javascript" src="https://form.jotform.com/jsform/260946537445062"></script>
         </div>
       </div>
       <div>
-        <div class="contact-line"><span class="k">Email</span><a href="mailto:david.watton@pixelarray.com.au" class="v">david.watton@pixelarray.com.au</a></div>
-        <div class="contact-line"><span class="k">Based</span><span class="v">Melbourne, Australia</span></div>
+        <div class="contact-meta">
+          <div class="contact-row"><span class="k">Email</span><a href="mailto:david.watton@pixelarray.com.au" class="v">david.watton@pixelarray.com.au</a></div>
+          <div class="contact-row"><span class="k">Accounts</span><a href="mailto:accounts@pixelarray.com.au" class="v">accounts@pixelarray.com.au</a></div>
+          <div class="contact-row"><span class="k">Studio</span><span class="v">Melbourne, Australia</span></div>
+          <div class="contact-row"><span class="k">License Term</span><span class="v">5 business days per event</span></div>
+        </div>
       </div>
     </div>
 
     <div class="foot-grid">
-      <div class="foot-col" style="grid-column: span 2;">
-        <p class="brand" style="margin-bottom:0.75rem;"><span class="mark" aria-hidden="true"></span>Pixel<span class="x">Array</span></p>
-        <p style="color:var(--paper-dim);font-size:0.88rem;line-height:1.6;max-width:22rem;">Turnkey event SaaS tools and custom technical programming solutions.</p>
+      <div class="foot-col">
+        <a href="index.html" class="brand" style="margin-bottom:0.85rem;">
+          <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span><span></span></span>
+          <span>Pixel <span class="brand-muted">Array</span></span>
+        </a>
+        <p style="color:var(--text-muted);font-size:0.88rem;line-height:1.65;max-width:20rem;margin:0;">Turnkey event software and custom technical automation engineered in Melbourne for live production.</p>
       </div>
       <div class="foot-col">
-        <p class="ft-head">SaaS Suite &amp; Tools</p>
+        <p class="ft-head">DaveCo Suite</p>
         <a href="seating-chart.html">TableCo Seating</a>
-        <a href="scale.html">Interactive Scale</a>
-        <a href="expo.html">Lead Capture ($9.99)</a>
-        <a href="signal.html">SignalCo Comms ($14.99)</a>
-        <a href="timerco.html">TimerCo Timer ($9.99)</a>
-        <a href="qr.html" style="color: var(--marker);">Free QR Generator</a>
+        <a href="scale.html">ScaleCo Polling</a>
+        <a href="expo.html">CaptureCo Expo</a>
+        <a href="signal.html">SignalCo Comms</a>
+        <a href="timerco.html">TimerCo Stage Timer</a>
+        <a href="qr.html">Free QR Generator</a>
       </div>
       <div class="foot-col">
-        <p class="ft-head">Studio &amp; Dev</p>
-        <a href="#software">Custom Software Builds</a>
-        <a href="#software">Technical Programming</a>
+        <p class="ft-head">Studio</p>
+        <a href="index.html#software">Custom Software Builds</a>
+        <a href="index.html#pipeline">Deployment Pipeline</a>
+        <a href="index.html#book">Book a Meeting</a>
       </div>
       <div class="foot-col">
         <p class="ft-head">Clients</p>
-        <a href="pay.html">Pay invoice</a>
-        <a href="#book">Book a meeting</a>
+        <a href="pay.html">Pay Invoice</a>
+        <a href="dashboard.html">Pro Hub</a>
+        <a href="mailto:david.watton@pixelarray.com.au">Email Studio</a>
       </div>
     </div>
 
     <div class="foot-bottom">
-      <small>© <span id="y"></span> Pixel Array.</small>
+      <span>© <span id="y"></span> Pixel Array. Melbourne, Australia.</span>
       <span class="legal">
         <a href="privacy.html">Privacy</a>
         <a href="terms.html">Terms</a>
@@ -356,7 +477,6 @@
   </div>
 </footer>
 
-<script>document.getElementById('y').textContent = new Date().getFullYear();</script>
 <script src="js/main.js"></script>
 </body>
 </html>
