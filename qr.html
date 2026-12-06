@@ -3,176 +3,213 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Free QR Code Generator | Pixel Array</title>
+    <title>Free No-Expiry QR Code Generator | Pixel Array</title>
     <meta name="description" content="Generate high-res, non-expiring QR codes for your live events instantly. No sign-up required.">
-    
-    <!-- Lightweight QR Code Library -->
+
+    <link rel="stylesheet" href="css/main.css">
     <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
-
-    <style>
-        :root {
-            --brand-primary: #8b55d6;
-            --brand-secondary: #5e309c;
-            --bg-color: #0b0b0b;
-            --ink-raised: #1a1a1a;
-            --text-main: #ffffff;
-            --paper-dim: #aaaaaa;
-            --line-strong: rgba(255, 255, 255, 0.1);
-        }
-
-        body { 
-            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; 
-            background: var(--bg-color); 
-            color: var(--text-main); 
-            display: flex; 
-            flex-direction: column; 
-            align-items: center; 
-            justify-content: center; 
-            min-height: 100vh; 
-            margin: 0; 
-            padding: 20px; 
-        }
-
-        .container { 
-            background: var(--ink-raised); 
-            padding: 40px; 
-            border-radius: 12px; 
-            max-width: 500px; 
-            width: 100%; 
-            text-align: center; 
-            border: 1px solid var(--line-strong); 
-            box-shadow: 0 20px 50px rgba(0,0,0,0.5);
-        }
-
-        h1 { margin: 0 0 10px 0; font-size: 28px; text-transform: uppercase; letter-spacing: 1px;}
-        p.subtitle { color: var(--paper-dim); margin: 0 0 30px 0; font-size: 14px; }
-
-        input { 
-            width: 100%; 
-            padding: 15px; 
-            background: rgba(0,0,0,0.5); 
-            border: 1px solid var(--line-strong); 
-            color: white; 
-            border-radius: 8px; 
-            font-size: 16px; 
-            box-sizing: border-box; 
-            transition: all 0.3s;
-        }
-        input:focus { outline: none; border-color: var(--brand-primary); box-shadow: 0 0 15px rgba(139, 85, 214, 0.2); }
-
-        #qrcode { 
-            margin: 30px auto; 
-            padding: 20px; 
-            background: white; 
-            display: inline-block; 
-            border-radius: 8px; 
-            min-height: 200px;
-            min-width: 200px;
-        }
-
-        .download-btn {
-            display: inline-block;
-            width: 100%;
-            padding: 15px;
-            background: #222;
-            color: white;
-            text-transform: uppercase;
-            letter-spacing: 1px;
-            font-weight: bold;
-            border: 1px solid var(--line-strong);
-            border-radius: 8px;
-            cursor: pointer;
-            transition: all 0.2s;
-            box-sizing: border-box;
-            margin-bottom: 30px;
-        }
-        .download-btn:hover { background: #333; }
-
-        /* --- THE UPSELL BANNER --- */
-        .upsell { 
-            margin-top: 20px; 
-            padding: 25px; 
-            background: linear-gradient(135deg, rgba(139, 85, 214, 0.1) 0%, rgba(0,0,0,0) 100%); 
-            border: 1px solid var(--brand-primary); 
-            border-radius: 8px; 
-            text-align: left;
-        }
-        
-        .upsell h3 { margin: 0 0 10px 0; font-size: 18px; color: var(--brand-primary); }
-        .upsell p { color: var(--paper-dim); font-size: 14px; margin: 0 0 20px 0; line-height: 1.5;}
-        
-        .upsell-btn { 
-            display: block; 
-            text-align: center;
-            padding: 12px; 
-            background: var(--brand-primary); 
-            color: white; 
-            text-decoration: none; 
-            border-radius: 6px; 
-            font-weight: bold; 
-            text-transform: uppercase;
-            letter-spacing: 1px;
-            transition: background 0.2s;
-        }
-        .upsell-btn:hover { background: var(--brand-secondary); }
-
-    </style>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-X68VEX2VRE"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-X68VEX2VRE');
+</script>
 </head>
-<body>
+<body data-theme="qr">
 
-<div class="container">
-    <h1>QR Code Generator</h1>
-    <p class="subtitle">Enter your URL below. No sign-up, no expiration.</p>
+<a href="#main" class="sr-only">Skip to content</a>
 
-    <input type="text" id="urlInput" placeholder="https://your-event-link.com" autocomplete="off">
+<header class="site-head">
+  <div class="head-row">
+    <a href="index.html" class="brand" aria-label="Pixel Array Home">
+      <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span><span></span></span>
+      <span>Pixel <span class="brand-muted">Array</span></span>
+    </a>
 
-    <div id="qrcode"></div>
-    
-    <button class="download-btn" id="downloadBtn" style="display: none;">Download QR Code</button>
+    <nav class="primary" aria-label="Primary">
+      <div class="nav-dropdown" data-dropdown>
+        <button type="button" class="nav-drop-btn" data-dropdown-trigger aria-expanded="false" aria-haspopup="true">
+          DaveCo Suite
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+        </button>
+        <div class="nav-drop-menu" role="menu">
+          <a href="seating-chart.html" class="nav-drop-item" role="menuitem">
+            <div><strong><span class="dot" style="background:#E59852"></span>TableCo</strong><span class="desc">Live sync seating charts &amp; kiosks</span></div>
+            <span class="price">$14.99</span>
+          </a>
+          <a href="scale.html" class="nav-drop-item" role="menuitem">
+            <div><strong><span class="dot" style="background:#5AC8FA"></span>ScaleCo</strong><span class="desc">Real-time audience polling physics</span></div>
+            <span class="price">$9.99</span>
+          </a>
+          <a href="expo.html" class="nav-drop-item" role="menuitem">
+            <div><strong><span class="dot" style="background:#34D399"></span>CaptureCo</strong><span class="desc">Branded expo lead capture &amp; CSV</span></div>
+            <span class="price">$9.99</span>
+          </a>
+          <a href="signal.html" class="nav-drop-item" role="menuitem">
+            <div><strong><span class="dot" style="background:#FF6B4A"></span>SignalCo</strong><span class="desc">Site-wide digital comms matrix</span></div>
+            <span class="price">$14.99</span>
+          </a>
+          <a href="timerco.html" class="nav-drop-item" role="menuitem">
+            <div><strong><span class="dot" style="background:#3B82F6"></span>TimerCo</strong><span class="desc">Zero-latency DSM stage timer</span></div>
+            <span class="price">$9.99</span>
+          </a>
+          <div class="nav-drop-divider"></div>
+          <a href="qr.html" class="nav-drop-item active" role="menuitem">
+            <div><strong><span class="dot" style="background:#F5F5F7"></span>QR Generator</strong><span class="desc">Permanent, no-expiry event QR codes</span></div>
+            <span class="price">Free</span>
+          </a>
+        </div>
+      </div>
+      <a href="index.html#software">Custom Dev</a>
+      <a href="qr.html" class="active">Free QR Tool</a>
+      <a href="pay.html">Pay Invoice</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
 
-    <!-- THE CAPTURECO UPSELL -->
-    <div class="upsell">
-        <h3>Scanning this to a Google Form?</h3>
-        <p>Upgrade your check-in experience. Deploy a custom, branded lead capture program with zero-latency cloud syncing and instant Excel exports for just <strong>$9.99</strong> per event.</p>
-        <a href="https://pixelarray.com.au/expo.html" class="upsell-btn" target="_blank">Explore CaptureCo</a>
+    <div class="head-actions">
+      <a href="index.html#daveco-suite" class="btn btn-primary btn-sm cta-desktop">Explore Suite</a>
+      <button type="button" class="nav-toggle" data-nav-open aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
     </div>
-</div>
+  </div>
+</header>
 
+<div class="scrim" data-scrim></div>
+<nav id="mobile-nav" class="mobile-panel" data-nav-panel aria-label="Mobile navigation">
+  <button type="button" class="close" data-nav-close aria-label="Close menu">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 18L18 6M6 6l12 12"/></svg>
+  </button>
+  <p class="mobile-section-label">DaveCo Software Suite</p>
+  <a href="seating-chart.html">TableCo Seating <span class="tag">$14.99</span></a>
+  <a href="scale.html">ScaleCo Polling <span class="tag">$9.99</span></a>
+  <a href="expo.html">CaptureCo Expo <span class="tag">$9.99</span></a>
+  <a href="signal.html">SignalCo Comms <span class="tag">$14.99</span></a>
+  <a href="timerco.html">TimerCo DSM <span class="tag">$9.99</span></a>
+  <p class="mobile-section-label">Studio &amp; Clients</p>
+  <a href="qr.html">Free QR Generator <span class="tag">Free</span></a>
+  <a href="index.html#software">Custom Development</a>
+  <a href="pay.html">Pay Invoice</a>
+  <a href="index.html#contact">Contact</a>
+  <a href="index.html#daveco-suite" class="btn btn-primary btn-full mobile-cta">Explore Suite</a>
+</nav>
+
+<main id="main" class="centered-page">
+  <div class="wrap">
+    <div style="text-align:center;max-width:560px;margin:0 auto 2.5rem;" class="reveal">
+      <div class="pill"><span class="led" aria-hidden="true"></span>100% Free Event Utility</div>
+      <h1 class="hero-title" style="font-size:clamp(2.2rem,5vw,3.4rem);margin-bottom:0.85rem;">QR Code <span class="muted">Generator.</span></h1>
+      <p style="color:var(--text-muted);margin:0;">Direct static QR encoding in your browser. Zero tracking redirects, zero expiration dates, zero sign-up walls.</p>
+    </div>
+
+    <div class="surface-box reveal" style="transition-delay:70ms;">
+      <div class="form-group" style="margin-bottom:0;">
+        <label for="urlInput" class="form-label">Destination URL or Text</label>
+        <input type="text" id="urlInput" class="input-field" placeholder="https://your-event-link.com" autocomplete="off">
+      </div>
+
+      <div id="qrStage" class="qr-stage">
+        <div id="qrcode"></div>
+        <span id="qrPlaceholder" class="qr-placeholder">Paste a URL above to render high-res QR</span>
+      </div>
+
+      <button type="button" class="btn btn-primary btn-lg btn-full" id="downloadBtn" style="display:none;margin-bottom:1.75rem;">Download PNG</button>
+
+      <!-- CAPTURECO UPSELL -->
+      <div style="padding:1.5rem;background:var(--bg-card);border:1px solid var(--border-med);border-radius:var(--radius-md);">
+        <p class="eyebrow" style="margin-bottom:0.5rem;">Upgrade Your Stand</p>
+        <h3 style="margin:0 0 0.45rem;font-size:1.1rem;letter-spacing:-0.02em;">Scanning this to a Google Form?</h3>
+        <p style="color:var(--text-muted);font-size:0.88rem;line-height:1.6;margin:0 0 1.15rem;">Deploy a branded expo lead capture kiosk with zero-latency cloud syncing and one-click Excel exports for <strong style="color:var(--text);">$9.99</strong> per event.</p>
+        <a href="expo.html" class="btn btn-secondary btn-full">Explore CaptureCo →</a>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer id="contact" class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-col">
+        <a href="index.html" class="brand" style="margin-bottom:0.85rem;">
+          <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span><span></span></span>
+          <span>Pixel <span class="brand-muted">Array</span></span>
+        </a>
+        <p style="color:var(--text-muted);font-size:0.88rem;line-height:1.65;max-width:20rem;margin:0;">Turnkey event software and custom technical automation engineered in Melbourne for live production.</p>
+      </div>
+      <div class="foot-col">
+        <p class="ft-head">DaveCo Suite</p>
+        <a href="seating-chart.html">TableCo Seating</a>
+        <a href="scale.html">ScaleCo Polling</a>
+        <a href="expo.html">CaptureCo Expo</a>
+        <a href="signal.html">SignalCo Comms</a>
+        <a href="timerco.html">TimerCo Stage Timer</a>
+        <a href="qr.html" class="active">Free QR Generator</a>
+      </div>
+      <div class="foot-col">
+        <p class="ft-head">Studio</p>
+        <a href="index.html#software">Custom Software Builds</a>
+        <a href="index.html#pipeline">Deployment Pipeline</a>
+        <a href="index.html#book">Book a Meeting</a>
+      </div>
+      <div class="foot-col">
+        <p class="ft-head">Clients</p>
+        <a href="pay.html">Pay Invoice</a>
+        <a href="dashboard.html">Pro Hub</a>
+        <a href="mailto:david.watton@pixelarray.com.au">Email Studio</a>
+      </div>
+    </div>
+
+    <div class="foot-bottom">
+      <span>© <span id="y"></span> Pixel Array. Melbourne, Australia.</span>
+      <span class="legal">
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
 <script>
     const urlInput = document.getElementById('urlInput');
     const qrcodeContainer = document.getElementById('qrcode');
+    const qrStage = document.getElementById('qrStage');
+    const qrPlaceholder = document.getElementById('qrPlaceholder');
     const downloadBtn = document.getElementById('downloadBtn');
-    
+
     let qr = null;
 
-    // Generate QR in real-time as they type
     urlInput.addEventListener('input', function() {
         const text = urlInput.value.trim();
-        
-        // Clear previous QR
         qrcodeContainer.innerHTML = '';
-        
+
         if (text) {
+            qrPlaceholder.style.display = 'none';
+            qrStage.classList.add('has-code');
             qr = new QRCode(qrcodeContainer, {
                 text: text,
-                width: 200,
-                height: 200,
-                colorDark : "#000000",
-                colorLight : "#ffffff",
-                correctLevel : QRCode.CorrectLevel.H
+                width: 240,
+                height: 240,
+                colorDark: "#000000",
+                colorLight: "#ffffff",
+                correctLevel: QRCode.CorrectLevel.H
             });
-            downloadBtn.style.display = 'block';
+            downloadBtn.style.display = 'inline-flex';
         } else {
+            qrPlaceholder.style.display = 'block';
+            qrStage.classList.remove('has-code');
             downloadBtn.style.display = 'none';
         }
     });
 
-    // Handle downloading the image
     downloadBtn.addEventListener('click', function() {
         const img = qrcodeContainer.querySelector('img');
-        if (img) {
+        const canvas = qrcodeContainer.querySelector('canvas');
+        const dataUrl = (img && img.src) ? img.src : (canvas ? canvas.toDataURL('image/png') : null);
+        if (dataUrl) {
             const link = document.createElement('a');
-            link.href = img.src;
+            link.href = dataUrl;
             link.download = 'Event-QR-Code.png';
             document.body.appendChild(link);
             link.click();
@@ -180,6 +217,5 @@
         }
     });
 </script>
-
 </body>
 </html>
