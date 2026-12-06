@@ -3,140 +3,223 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pay an invoice · Pixel Array</title>
+    <title>Pay an Invoice | Pixel Array</title>
     <meta name="description" content="Pay your Pixel Array invoice securely online with Stripe.">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.css">
+
     <link rel="stylesheet" href="css/main.css">
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script src="tailwind.config.js"></script>
-
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-X68VEX2VRE"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-
-      gtag('config', 'G-X68VEX2VRE');
-    </script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-X68VEX2VRE');
+</script>
 </head>
-<body class="cinematic antialiased overflow-x-hidden min-h-screen flex flex-col">
+<body>
 
-    <div class="cine-vignette" aria-hidden="true"></div>
-    <div class="cine-grain" aria-hidden="true"></div>
+<a href="#main" class="sr-only">Skip to content</a>
 
-    <a href="#main" class="sr-only focus:absolute focus:top-4 focus:left-4 focus:z-[100] focus:px-4 focus:py-2 focus:bg-white focus:text-black focus:rounded-md">Skip to content</a>
+<header class="site-head">
+  <div class="head-row">
+    <a href="index.html" class="brand" aria-label="Pixel Array Home">
+      <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span><span></span></span>
+      <span>Pixel <span class="brand-muted">Array</span></span>
+    </a>
 
-    <div class="fixed top-0 left-0 right-0 z-[60]" data-site-header>
-        <div class="utility-bar hidden sm:block text-cine-muted">
-            <div class="max-w-7xl mx-auto px-5 md:px-8 h-9 flex items-center justify-end gap-6">
-                <a href="index.html#policies" class="hover:text-white transition-colors">Terms &amp; conditions</a>
-                <a href="index.html#policies" class="hover:text-white transition-colors">Privacy policy</a>
-                <a href="index.html#policies" class="hover:text-white transition-colors">Return policy</a>
-            </div>
+    <nav class="primary" aria-label="Primary">
+      <div class="nav-dropdown" data-dropdown>
+        <button type="button" class="nav-drop-btn" data-dropdown-trigger aria-expanded="false" aria-haspopup="true">
+          DaveCo Suite
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+        </button>
+        <div class="nav-drop-menu" role="menu">
+          <a href="seating-chart.html" class="nav-drop-item" role="menuitem">
+            <div><strong><span class="dot" style="background:#E59852"></span>TableCo</strong><span class="desc">Live sync seating charts &amp; kiosks</span></div>
+            <span class="price">$14.99</span>
+          </a>
+          <a href="scale.html" class="nav-drop-item" role="menuitem">
+            <div><strong><span class="dot" style="background:#5AC8FA"></span>ScaleCo</strong><span class="desc">Real-time audience polling physics</span></div>
+            <span class="price">$9.99</span>
+          </a>
+          <a href="expo.html" class="nav-drop-item" role="menuitem">
+            <div><strong><span class="dot" style="background:#34D399"></span>CaptureCo</strong><span class="desc">Branded expo lead capture &amp; CSV</span></div>
+            <span class="price">$9.99</span>
+          </a>
+          <a href="signal.html" class="nav-drop-item" role="menuitem">
+            <div><strong><span class="dot" style="background:#FF6B4A"></span>SignalCo</strong><span class="desc">Site-wide digital comms matrix</span></div>
+            <span class="price">$14.99</span>
+          </a>
+          <a href="timerco.html" class="nav-drop-item" role="menuitem">
+            <div><strong><span class="dot" style="background:#3B82F6"></span>TimerCo</strong><span class="desc">Zero-latency DSM stage timer</span></div>
+            <span class="price">$9.99</span>
+          </a>
+          <div class="nav-drop-divider"></div>
+          <a href="qr.html" class="nav-drop-item" role="menuitem">
+            <div><strong><span class="dot" style="background:#F5F5F7"></span>QR Generator</strong><span class="desc">Permanent, no-expiry event QR codes</span></div>
+            <span class="price">Free</span>
+          </a>
         </div>
-        <div class="surface-strong">
-            <div class="max-w-7xl mx-auto px-5 md:px-8 h-[3.75rem] md:h-[var(--nav-h)] flex items-center justify-between gap-4">
-                <a href="index.html" class="font-display text-lg font-bold tracking-tight text-white leading-tight">
-                    Pixel<span class="text-cine-accent"> Array</span>
-                </a>
-                <nav class="flex items-center gap-6 text-sm font-medium text-cine-muted" aria-label="Primary">
-                    <a href="index.html#live-streaming" class="hover:text-white transition-colors hidden sm:inline">Production</a>
-                    <a href="index.html#pay" class="hover:text-white transition-colors">Pay invoice</a>
-                    <a href="index.html" class="hover:text-white transition-colors">Home</a>
-                </nav>
-            </div>
-        </div>
+      </div>
+      <a href="index.html#software">Custom Dev</a>
+      <a href="qr.html">Free QR Tool</a>
+      <a href="pay.html" class="active">Pay Invoice</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+
+    <div class="head-actions">
+      <a href="index.html" class="btn btn-primary btn-sm cta-desktop">Back to Home</a>
+      <button type="button" class="nav-toggle" data-nav-open aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="scrim" data-scrim></div>
+<nav id="mobile-nav" class="mobile-panel" data-nav-panel aria-label="Mobile navigation">
+  <button type="button" class="close" data-nav-close aria-label="Close menu">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 18L18 6M6 6l12 12"/></svg>
+  </button>
+  <p class="mobile-section-label">DaveCo Software Suite</p>
+  <a href="seating-chart.html">TableCo Seating <span class="tag">$14.99</span></a>
+  <a href="scale.html">ScaleCo Polling <span class="tag">$9.99</span></a>
+  <a href="expo.html">CaptureCo Expo <span class="tag">$9.99</span></a>
+  <a href="signal.html">SignalCo Comms <span class="tag">$14.99</span></a>
+  <a href="timerco.html">TimerCo DSM <span class="tag">$9.99</span></a>
+  <p class="mobile-section-label">Studio &amp; Clients</p>
+  <a href="qr.html">Free QR Generator <span class="tag">Free</span></a>
+  <a href="index.html#software">Custom Development</a>
+  <a href="pay.html">Pay Invoice</a>
+  <a href="index.html#contact">Contact</a>
+  <a href="index.html" class="btn btn-primary btn-full mobile-cta">Back to Home</a>
+</nav>
+
+<main id="main" class="centered-page">
+  <div class="wrap">
+    <div style="text-align:center;max-width:520px;margin:0 auto 2.5rem;" class="reveal">
+      <p class="eyebrow">Client Billing</p>
+      <h1 class="hero-title" style="font-size:clamp(2.2rem,5vw,3.3rem);margin-bottom:0.85rem;">Pay an <span class="muted">invoice.</span></h1>
+      <p style="color:var(--text-muted);margin:0;">Card payments are processed securely online via Stripe. Your invoice number is automatically attached to the transaction reference.</p>
     </div>
 
-    <main id="main" class="flex-1 px-5 md:px-8 pt-28 sm:pt-32 pb-16 md:pb-24">
-        <div class="max-w-lg mx-auto">
-            <p class="text-cine-accent text-xs font-semibold tracking-[0.2em] uppercase mb-4 text-center">Clients</p>
-            <h1 class="font-display text-3xl md:text-4xl font-bold text-white text-center mb-3">Pay an invoice</h1>
-            <p class="text-cine-muted text-center text-sm leading-relaxed mb-10">
-                Card payments are processed securely online. Your invoice number is attached to the transaction for our accounting team.
-            </p>
+    <form id="pay-form" class="surface-box reveal" style="transition-delay:70ms;" novalidate>
+      <div class="form-group">
+        <label for="invoice" class="form-label">Invoice number <span style="color:var(--danger);">*</span></label>
+        <input type="text" id="invoice" name="invoice" required autocomplete="off" placeholder="e.g. PA-2026-0142" class="input-field">
+        <p class="form-hint">Enter the invoice number exactly as shown on your PDF.</p>
+      </div>
 
-            <form id="pay-form" class="surface rounded-2xl p-8 md:p-10 space-y-6" novalidate>
-                <div>
-                    <label for="invoice" class="block text-xs font-semibold uppercase tracking-wider text-cine-muted mb-2">Invoice number <span class="text-red-400/90">*</span></label>
-                    <input type="text" id="invoice" name="invoice" required autocomplete="off" placeholder="e.g. PA-2026-0142"
-                        class="w-full px-4 py-3 rounded-lg bg-black/40 border border-white/10 text-white placeholder:text-white/25 focus:outline-none focus:ring-2 focus:ring-cine-accent/40 focus:border-cine-accent/50">
-                    <p class="mt-2 text-xs text-cine-muted">Use the invoice number exactly as shown on your PDF.</p>
-                </div>
+      <div class="form-group">
+        <label for="company" class="form-label">Company / project (optional)</label>
+        <input type="text" id="company" name="company" autocomplete="organization" placeholder="Production company name" class="input-field">
+      </div>
 
-                <div>
-                    <label for="company" class="block text-xs font-semibold uppercase tracking-wider text-cine-muted mb-2">Company / project (optional)</label>
-                    <input type="text" id="company" name="company" autocomplete="organization"
-                        class="w-full px-4 py-3 rounded-lg bg-black/40 border border-white/10 text-white placeholder:text-white/25 focus:outline-none focus:ring-2 focus:ring-cine-accent/40 focus:border-cine-accent/50"
-                        placeholder="Production company name">
-                </div>
+      <div class="info-callout">
+        <strong>Before you pay</strong>
+        <ul>
+          <li>Confirm the payment amount matches your PDF invoice.</li>
+          <li>For purchase orders or bank transfers, email <a href="mailto:accounts@pixelarray.com.au">accounts@pixelarray.com.au</a>.</li>
+        </ul>
+      </div>
 
-                <div class="rounded-lg bg-cine-accent/10 border border-cine-accent/20 p-4 text-sm text-cine-muted leading-relaxed">
-                    <p class="text-white font-medium mb-1">Before you pay</p>
-                    <ul class="list-disc list-inside space-y-1 text-xs md:text-sm">
-                        <li>Confirm the amount matches your invoice.</li>
-                        <li>For purchase orders or wire transfers, email <a href="mailto:accounts@pixelarray.com.au" class="text-cine-accent hover:underline">accounts@pixelarray.com.au</a>.</li>
-                    </ul>
-                </div>
+      <button type="submit" class="btn btn-primary btn-lg btn-full">Continue to Secure Payment</button>
+      <p class="stripe-trust"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg> Encrypted card processing powered by Stripe</p>
 
-                <button type="submit" class="w-full py-4 bg-cine-accent text-cine-bg font-bold rounded-md hover:brightness-110 transition">
-                    Continue to secure payment
-                </button>
+      <p id="pay-config-msg" class="hidden" style="margin:1rem 0 0;padding:0.85rem 1rem;border-radius:8px;background:rgba(229,152,82,0.1);border:1px solid rgba(229,152,82,0.35);color:#F3C696;font-size:0.84rem;text-align:center;">
+        Set your Stripe Payment Link in <code>pay.html</code> (search for <code>STRIPE_PAYMENT_LINK</code>).
+      </p>
+    </form>
 
-                <p id="pay-config-msg" class="hidden text-center text-sm text-amber-200/90 bg-amber-500/10 border border-amber-500/20 rounded-lg px-4 py-3">
-                    Set your Stripe Payment Link in <code class="text-xs text-white/80">pay.html</code> (search for <code class="text-xs text-white/80">STRIPE_PAYMENT_LINK</code>).
-                </p>
-            </form>
+    <p style="text-align:center;margin-top:2rem;font-size:0.85rem;color:var(--text-muted);">
+      <a href="index.html">← Back to Pixel Array</a>
+    </p>
+  </div>
+</main>
 
-            <p class="text-center text-xs text-cine-muted/70 mt-8">
-                <a href="index.html" class="hover:text-white transition-colors">← Back to Pixel Array</a>
-            </p>
-        </div>
-    </main>
+<footer id="contact" class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-col">
+        <a href="index.html" class="brand" style="margin-bottom:0.85rem;">
+          <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span><span></span></span>
+          <span>Pixel <span class="brand-muted">Array</span></span>
+        </a>
+        <p style="color:var(--text-muted);font-size:0.88rem;line-height:1.65;max-width:20rem;margin:0;">Turnkey event software and custom technical automation engineered in Melbourne for live production.</p>
+      </div>
+      <div class="foot-col">
+        <p class="ft-head">DaveCo Suite</p>
+        <a href="seating-chart.html">TableCo Seating</a>
+        <a href="scale.html">ScaleCo Polling</a>
+        <a href="expo.html">CaptureCo Expo</a>
+        <a href="signal.html">SignalCo Comms</a>
+        <a href="timerco.html">TimerCo Stage Timer</a>
+        <a href="qr.html">Free QR Generator</a>
+      </div>
+      <div class="foot-col">
+        <p class="ft-head">Studio</p>
+        <a href="index.html#software">Custom Software Builds</a>
+        <a href="index.html#pipeline">Deployment Pipeline</a>
+        <a href="index.html#book">Book a Meeting</a>
+      </div>
+      <div class="foot-col">
+        <p class="ft-head">Clients</p>
+        <a href="pay.html" class="active">Pay Invoice</a>
+        <a href="dashboard.html">Pro Hub</a>
+        <a href="mailto:david.watton@pixelarray.com.au">Email Studio</a>
+      </div>
+    </div>
 
-    <footer class="border-t border-white/[0.06] py-8 px-5 md:px-8 text-center text-xs text-cine-muted/60 shrink-0">
-        © <span id="y"></span> Pixel Array · <a href="mailto:accounts@pixelarray.com.au" class="hover:text-white transition-colors">accounts@pixelarray.com.au</a>
-    </footer>
+    <div class="foot-bottom">
+      <span>© <span id="y"></span> Pixel Array. Melbourne, Australia.</span>
+      <span class="legal">
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+      </span>
+    </div>
+  </div>
+</footer>
 
-    <script>
-        var STRIPE_PAYMENT_LINK = 'https://buy.stripe.com/fZu5kxfpj2592cb4q9bwk00';
-    </script>
+<script>
+    var STRIPE_PAYMENT_LINK = 'https://buy.stripe.com/fZu5kxfpj2592cb4q9bwk00';
+</script>
+<script src="js/main.js"></script>
+<script>
+    (function () {
+        var form = document.getElementById('pay-form');
+        var msg = document.getElementById('pay-config-msg');
+        if (!form) return;
 
-    <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
-    <script src="js/main.js"></script>
-    <script>
-        (function () {
-            var form = document.getElementById('pay-form');
-            var msg = document.getElementById('pay-config-msg');
-            if (!form) return;
+        form.addEventListener('submit', function (e) {
+            e.preventDefault();
+            var invInput = document.getElementById('invoice');
+            var inv = invInput.value.trim();
+            var co = document.getElementById('company').value.trim();
+            if (!inv) {
+                invInput.focus();
+                return;
+            }
 
-            form.addEventListener('submit', function (e) {
-                e.preventDefault();
-                var inv = document.getElementById('invoice').value.trim();
-                var co = document.getElementById('company').value.trim();
-                if (!inv) return;
+            var base = typeof STRIPE_PAYMENT_LINK === 'string' ? STRIPE_PAYMENT_LINK.trim() : '';
+            if (!base) {
+                msg.classList.remove('hidden');
+                msg.focus();
+                return;
+            }
 
-                var base = typeof STRIPE_PAYMENT_LINK === 'string' ? STRIPE_PAYMENT_LINK.trim() : '';
-                if (!base) {
-                    msg.classList.remove('hidden');
-                    msg.focus();
-                    return;
-                }
+            var url;
+            try {
+                url = new URL(base);
+            } catch (err) {
+                msg.classList.remove('hidden');
+                return;
+            }
 
-                var url;
-                try {
-                    url = new URL(base);
-                } catch (err) {
-                    msg.classList.remove('hidden');
-                    return;
-                }
+            var ref = co ? inv + ' · ' + co : inv;
+            url.searchParams.set('client_reference_id', ref);
 
-                var ref = co ? inv + ' · ' + co : inv;
-                url.searchParams.set('client_reference_id', ref);
-
-                window.location.href = url.toString();
-            });
-        })();
-    </script>
+            window.location.href = url.toString();
+        });
+    })();
+</script>
 </body>
 </html>
